@@ -1,6 +1,18 @@
 # Cursor config backup – agents, rules, skills, context
 
-Restore on a new machine:
+**Push this repo to GitHub (one-time):**
+
+1. Create a new repo on GitHub, e.g. `cursor-config` (empty, no README).
+2. In this folder run:
+   ```powershell
+   git remote add origin https://github.com/YOUR_USERNAME/cursor-config.git
+   git branch -M main
+   git push -u origin main
+   ```
+
+---
+
+**Restore on a new machine:**
 
 ```powershell
 git clone https://github.com/YOUR_USERNAME/cursor-config.git
